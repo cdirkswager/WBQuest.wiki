@@ -1,1 +1,5 @@
-Data Model
+# Data Model
+First Step: Need to build a word map of words for worldbuilding.
+Second Step: Thin out the list of objects until we have a list of important objects
+Third Step: Determine relationships
+Fourth Step: How does opportunity and case fit in?
