@@ -7,3 +7,9 @@
 ## Word Cloud Brainstorm
 
 <img src="https://i.imgur.com/q2i90k2.png" width=50% height=50%>
+
+## Data Model
+<img src="https://i.imgur.com/WTGWTTG.png" width=50% height=50%>
+🔹 - loosely coupled relationship, this can likely be a field level.
+⯁ - standard relationship, this will be a lookup relationship
+♦️ - tightly coupled relationship, this will likely be a master detail.
