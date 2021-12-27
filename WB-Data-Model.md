@@ -8,7 +8,8 @@
 
 <img src="https://i.imgur.com/q2i90k2.png" width=50% height=50%>
 
-## Data Model
+## Data Model:
+EDITS: Map has a master-detail relationship with itself. Primary map. map within a map.
 <img src="https://i.imgur.com/WTGWTTG.png" width=80% height=80%>  
    
 🔹 - loosely coupled relationship, this can likely be a field level.  
