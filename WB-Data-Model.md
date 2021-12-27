@@ -9,7 +9,7 @@
 <img src="https://i.imgur.com/q2i90k2.png" width=50% height=50%>
 
 ## Data Model
-<img src="https://i.imgur.com/WTGWTTG.png" width=50% height=50%>  
+<img src="https://i.imgur.com/WTGWTTG.png" width=80% height=80%>  
    
 🔹 - loosely coupled relationship, this can likely be a field level.  
   
